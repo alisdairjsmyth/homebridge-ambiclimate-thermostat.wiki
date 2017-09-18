@@ -8,3 +8,6 @@ These instructions are intended to help resolve API authentication issues report
 * Change directory into `test`
 * Edit the script `test-node-ambiclimate` using your favourite text editor (e.g. vi or Atom)
 * Modify the declaration block to reflect your implementation by providing values for `clientId`, `clientSecret`, `username` and `password`
+* Run `test-node-ambiclimate` on the command line
+
+`node test-node-ambiclimate`
